@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Douceur de Sica — Haute Pâtisserie Artisanale & Sur-Mesure</title>
+  <meta name="description" content="Pâtisserie artisanale Douceur de Sica : wedding cakes, entremets fins, tartes de saison et coffrets gourmands." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header id="navbar" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DS</span>
+        <span class="brand-text">
+          <span class="brand-name">Douceur de Sica</span>
+          <span class="brand-sub">Haute Pâtisserie</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link active">Accueil</a>
+        <a href="creations.html" class="nav-link">Nos Créations</a>
+        <a href="atelier.html" class="nav-link">L'Atelier</a>
+        <a href="commander.html" class="nav-link">Commander</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="commander.html" class="btn btn-primary btn-sm hide-mobile">
+          <span>Demander un devis</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <button id="mobile-menu-btn" class="burger-btn" aria-label="Ouvrir le menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="index.html" class="mobile-link active">Accueil</a>
+      <a href="creations.html" class="mobile-link">Nos Créations</a>
+      <a href="atelier.html" class="mobile-link">L'Atelier</a>
+      <a href="commander.html" class="mobile-link">Commander</a>
+      <a href="commander.html" class="btn btn-primary btn-full">Demander un devis</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">
+            <i data-lucide="award"></i>
+            Artisanat Gourmand &amp; Sur-Mesure
+          </span>
+          <h1 class="hero-title">
+            L'art sucré qui sublime vos instants <em>inoubliables.</em>
+          </h1>
+          <p class="hero-desc">
+            Chez <strong>Douceur de Sica</strong>, chaque création est imaginée comme une pièce unique. Gâteaux de cérémonie, entremets délicats et coffrets d'exception façonnés à la main avec des ingrédients nobles.
+          </p>
+
+          <div class="hero-actions">
+            <a href="creations.html" class="btn btn-primary">
+              <span>Explorer le portfolio</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="commander.html" class="btn btn-outline">
+              <i data-lucide="calendar"></i>
+              <span>Commander sur-mesure</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <div class="stars" aria-label="Note 5 étoiles">
+                <i data-lucide="star" class="star-filled"></i>
+                <i data-lucide="star" class="star-filled"></i>
+                <i data-lucide="star" class="star-filled"></i>
+                <i data-lucide="star" class="star-filled"></i>
+                <i data-lucide="star" class="star-filled"></i>
+              </div>
+              <p><strong>4.9/5</strong> sur plus de 250 événements</p>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <p class="trust-highlight">100% Fait Maison</p>
+              <p>Sans conservateurs ni arômes artificiels</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="hero-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1622063531136-e7efff4ece72?auto=format&fit=crop&w=1200&q=85"
+              alt="Gâteau floral artisanal signé Douceur de Sica"
+            />
+          </div>
+          <div class="hero-floating-card">
+            <div class="floating-icon">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <div>
+              <span class="floating-label">Création du moment</span>
+              <p class="floating-title">L'Éclat Floral Vanille &amp; Framboise</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bandeau Valeurs -->
+    <section class="values-strip">
+      <div class="container values-grid">
+        <div class="value-item reveal">
+          <div class="value-icon"><i data-lucide="leaf"></i></div>
+          <div>
+            <h3>Ingrédients d'Exception</h3>
+            <p>Beurre fin, chocolat grand cru, vanille naturelle et fruits frais rigoureusement sélectionnés.</p>
+          </div>
+        </div>
+        <div class="value-item reveal">
+          <div class="value-icon"><i data-lucide="palette"></i></div>
+          <div>
+            <h3>Design Sur-Mesure</h3>
+            <p>Couleurs, textures et saveurs accordées avec précision au thème de votre événement.</p>
+          </div>
+        </div>
+        <div class="value-item reveal">
+          <div class="value-icon"><i data-lucide="clock"></i></div>
+          <div>
+            <h3>Fraîcheur Absolue</h3>
+            <p>Chaque commande est préparée la veille et le matin même pour une légèreté incomparable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aperçu Créations Phares (alimenté par script.js) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">Sélection du Chef</span>
+            <h2 class="section-title">Nos Créations Phares</h2>
+          </div>
+          <a href="creations.html" class="link-arrow">
+            <span>Voir tout le portfolio</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div id="featured-grid" class="cards-grid">
+          <!-- Injecté dynamiquement par script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head-center reveal">
+          <span class="section-eyebrow">Ils nous ont fait confiance</span>
+          <h2 class="section-title">Doux mots de nos clients</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars">
+              <i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i>
+            </div>
+            <p class="testimonial-quote">
+              « Notre gâteau de mariage était époustouflant ! Tous les invités ont complimenté sa légèreté et le décor floral était exactement comme rêvé. »
+            </p>
+            <div class="testimonial-author">
+              <strong>Aïcha &amp; Marc K.</strong>
+              <span>Wedding Cake — 120 parts</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars">
+              <i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i>
+            </div>
+            <p class="testimonial-quote">
+              « Les coffrets de macarons commandés pour notre séminaire ont fait l'unanimité. Présentation impeccable et livraison ponctuelle. »
+            </p>
+            <div class="testimonial-author">
+              <strong>Nadia Mensah</strong>
+              <span>Événement Corporate</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars">
+              <i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i><i data-lucide="star" class="star-filled"></i>
+            </div>
+            <p class="testimonial-quote">
+              « L'entremet chocolat grand cru est tout simplement divin. Douceur de Sica est devenue notre adresse incontournable en famille. »
+            </p>
+            <div class="testimonial-author">
+              <strong>Sébastien D.</strong>
+              <span>Client fidèle</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bannière CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div>
+          <span class="section-eyebrow">Un événement à célébrer ?</span>
+          <h2>Imaginons ensemble votre prochaine pièce pâtissière.</h2>
+        </div>
+        <a href="commander.html" class="btn btn-gold">
+          <span>Demander un devis gratuit</span>
+          <i data-lucide="sparkles"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name-light">Douceur de Sica</span>
+        <p>Maison de haute pâtisserie artisanale spécialisée dans les créations sur-mesure, entremets fins et coffrets d'exception.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="creations.html">Nos Créations</a></li>
+          <li><a href="atelier.html">L'Atelier</a></li>
+          <li><a href="commander.html">Commander</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>L'Atelier</h4>
+        <ul class="footer-info">
+          <li>Quartier Haie Vive, Cotonou</li>
+          <li>Mardi – Samedi : 09h00 à 19h00</li>
+          <li>+229 01 97 00 00 00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> Douceur de Sica. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Modale Détail Création -->
+  <div id="creation-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card">
+      <button id="close-modal" class="modal-close" aria-label="Fermer">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div>
+          <span id="modal-category" class="modal-eyebrow"></span>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-desc" class="modal-desc"></p>
+          <div class="modal-flavors-box">
+            <strong>Notes de dégustation</strong>
+            <p id="modal-flavors"></p>
+          </div>
+        </div>
+        <button id="modal-order-btn" class="btn btn-primary btn-full">
+          <span>Choisir cette création</span>
+          <i data-lucide="arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

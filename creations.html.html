@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nos Créations — Douceur de Sica</title>
+  <meta name="description" content="Découvrez le portfolio complet de Douceur de Sica : gâteaux d'événements, entremets signatures, tartes fines et coffrets." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header id="navbar" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DS</span>
+        <span class="brand-text">
+          <span class="brand-name">Douceur de Sica</span>
+          <span class="brand-sub">Haute Pâtisserie</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="creations.html" class="nav-link active">Nos Créations</a>
+        <a href="atelier.html" class="nav-link">L'Atelier</a>
+        <a href="commander.html" class="nav-link">Commander</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="commander.html" class="btn btn-primary btn-sm hide-mobile">
+          <span>Demander un devis</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <button id="mobile-menu-btn" class="burger-btn" aria-label="Ouvrir le menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="index.html" class="mobile-link">Accueil</a>
+      <a href="creations.html" class="mobile-link active">Nos Créations</a>
+      <a href="atelier.html" class="mobile-link">L'Atelier</a>
+      <a href="commander.html" class="mobile-link">Commander</a>
+      <a href="commander.html" class="btn btn-primary btn-full">Demander un devis</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- En-tête de page -->
+    <section class="page-header">
+      <div class="container reveal">
+        <span class="section-eyebrow">Portfolio Gourmand</span>
+        <h1 class="page-title">Nos Créations Signatures</h1>
+        <p class="page-subtitle">
+          Explorez nos réalisations artisanales par univers. Cliquez sur n'importe quelle pièce pour consulter ses notes de dégustation et lancer votre commande.
+        </p>
+
+        <!-- Filtres interactifs -->
+        <div id="filter-buttons" class="filter-bar">
+          <button data-filter="all" class="filter-btn active">Tout voir</button>
+          <button data-filter="evenements" class="filter-btn">Événements</button>
+          <button data-filter="entremets" class="filter-btn">Entremets &amp; Tartes</button>
+          <button data-filter="coffrets" class="filter-btn">Coffrets &amp; Brunch</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grille Portfolio -->
+    <section class="section pt-0">
+      <div class="container">
+        <div id="portfolio-grid" class="cards-grid">
+          <!-- Injecté dynamiquement par script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Bannière Sur-Mesure -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div>
+          <span class="section-eyebrow">Une idée spécifique en tête ?</span>
+          <h2>Chaque gâteau peut être personnalisé selon votre thème.</h2>
+        </div>
+        <a href="commander.html" class="btn btn-gold">
+          <span>Créer mon gâteau sur-mesure</span>
+          <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name-light">Douceur de Sica</span>
+        <p>Maison de haute pâtisserie artisanale spécialisée dans les créations sur-mesure, entremets fins et coffrets d'exception.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="creations.html">Nos Créations</a></li>
+          <li><a href="atelier.html">L'Atelier</a></li>
+          <li><a href="commander.html">Commander</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>L'Atelier</h4>
+        <ul class="footer-info">
+          <li>Quartier Haie Vive, Cotonou</li>
+          <li>Mardi – Samedi : 09h00 à 19h00</li>
+          <li>+229 01 97 00 00 00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> Douceur de Sica. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Modale Détail Création -->
+  <div id="creation-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card">
+      <button id="close-modal" class="modal-close" aria-label="Fermer">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div>
+          <span id="modal-category" class="modal-eyebrow"></span>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-desc" class="modal-desc"></p>
+          <div class="modal-flavors-box">
+            <strong>Notes de dégustation</strong>
+            <p id="modal-flavors"></p>
+          </div>
+        </div>
+        <button id="modal-order-btn" class="btn btn-primary btn-full">
+          <span>Choisir cette création</span>
+          <i data-lucide="arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

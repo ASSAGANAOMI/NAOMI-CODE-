@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Atelier &amp; Savoir-Faire — Douceur de Sica</title>
+  <meta name="description" content="Découvrez l'histoire de Douceur de Sica, notre exigence sur les ingrédients et nos 3 étapes pour commander un gâteau sur-mesure." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header id="navbar" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DS</span>
+        <span class="brand-text">
+          <span class="brand-name">Douceur de Sica</span>
+          <span class="brand-sub">Haute Pâtisserie</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="creations.html" class="nav-link">Nos Créations</a>
+        <a href="atelier.html" class="nav-link active">L'Atelier</a>
+        <a href="commander.html" class="nav-link">Commander</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="commander.html" class="btn btn-primary btn-sm hide-mobile">
+          <span>Demander un devis</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <button id="mobile-menu-btn" class="burger-btn" aria-label="Ouvrir le menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="index.html" class="mobile-link">Accueil</a>
+      <a href="creations.html" class="mobile-link">Nos Créations</a>
+      <a href="atelier.html" class="mobile-link active">L'Atelier</a>
+      <a href="commander.html" class="mobile-link">Commander</a>
+      <a href="commander.html" class="btn btn-primary btn-full">Demander un devis</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- En-tête de page -->
+    <section class="page-header">
+      <div class="container reveal">
+        <span class="section-eyebrow">La Maison</span>
+        <h1 class="page-title">La passion du goût juste et du détail raffiné.</h1>
+        <p class="page-subtitle">
+          Dans notre atelier, la précision technique rencontre la générosité artisanale pour créer des souvenirs sucrés inoubliables.
+        </p>
+      </div>
+    </section>
+
+    <!-- Histoire & Double Image -->
+    <section class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-images reveal">
+          <div class="about-img-main">
+            <img
+              src="https://images.unsplash.com/photo-1709837167684-47d7ccf0ed89?auto=format&fit=crop&w=900&q=85"
+              alt="Cheffe pâtissière Douceur de Sica en atelier"
+            />
+          </div>
+          <div class="about-img-side">
+            <img
+              src="https://images.unsplash.com/photo-1649773289945-93a96051fd18?auto=format&fit=crop&w=800&q=85"
+              alt="Décoration minutieuse d'un gâteau d'événement"
+            />
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Notre Philosophie</span>
+          <h2 class="section-title">Des desserts équilibrés, jamais trop sucrés.</h2>
+          <p>
+            Née de l'amour du geste artisanal et des saveurs authentiques, <strong>Douceur de Sica</strong> réinvente la pâtisserie contemporaine avec élégance. Chaque recette est travaillée pour révéler la vraie richesse des matières premières : la douceur d'une vanille infusée, l'intensité d'un cacao grand cru ou l'acidité fraîche d'un fruit de saison.
+          </p>
+          <p>
+            Que ce soit pour un mariage intimiste, un anniversaire marquant ou un événement d'entreprise, nous accordons la même rigueur au montage, au pochage et à l'harmonie visuelle.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-number">+320</span>
+              <span class="stat-label">Gâteaux sur-mesure</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">18</span>
+              <span class="stat-label">Parfums signatures</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Fait main &amp; frais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processus en 3 étapes -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head-center reveal">
+          <span class="section-eyebrow">Accompagnement Sur-Mesure</span>
+          <h2 class="section-title text-light">Comment commander votre création ?</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Partagez votre envie</h3>
+            <p>Indiquez-nous la date de votre événement, le nombre de convives et l'ambiance souhaitée via notre formulaire ou sur WhatsApp.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Validation &amp; Saveurs</h3>
+            <p>Nous vous conseillons les meilleures alliances de biscuits, crèmes et fruits, puis validons ensemble l'esthétique et le devis.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Livraison Soignée</h3>
+            <p>Votre pièce est réalisée à la commande et acheminée en transport réfrigéré jusqu'à votre réception, ou retirée à l'atelier.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bannière CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div>
+          <span class="section-eyebrow">Prêt à passer commande ?</span>
+          <h2>Réservez votre créneau dans notre calendrier.</h2>
+        </div>
+        <div class="cta-group">
+          <a href="creations.html" class="btn btn-outline-light">Voir le portfolio</a>
+          <a href="commander.html" class="btn btn-gold">Demander un devis</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name-light">Douceur de Sica</span>
+        <p>Maison de haute pâtisserie artisanale spécialisée dans les créations sur-mesure, entremets fins et coffrets d'exception.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="creations.html">Nos Créations</a></li>
+          <li><a href="atelier.html">L'Atelier</a></li>
+          <li><a href="commander.html">Commander</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>L'Atelier</h4>
+        <ul class="footer-info">
+          <li>Quartier Haie Vive, Cotonou</li>
+          <li>Mardi – Samedi : 09h00 à 19h00</li>
+          <li>+229 01 97 00 00 00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> Douceur de Sica. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
